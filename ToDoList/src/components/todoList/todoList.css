@@ -1,0 +1,19 @@
+div{
+    background-color: lightgray;
+    padding: 10px;
+    border: 2px solid black;
+    
+}
+
+h1{
+    color: black;
+}
+
+input{
+    color: black;
+    background-color: lightgray;
+}
+
+.submit{
+    background-color: gray;
+}
